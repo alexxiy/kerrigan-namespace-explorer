@@ -1,0 +1,16 @@
+{
+  "name": "kerrigan-name-explorer",
+  "version": "1.0.0",
+  "description": "Explorer of the Kerrigan NameSpace registry (explorer.kerrigan-name.space)",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "scripts": {
+    "build:css": "tailwindcss -i ./css/tailwind.input.css -o ./css/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./css/tailwind.input.css -o ./css/tailwind.css --watch",
+    "set-version": "node scripts/set-version.mjs",
+    "test": "node --test scripts/*.test.mjs"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}

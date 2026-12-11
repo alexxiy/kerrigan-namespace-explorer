@@ -1,0 +1,108 @@
+<!-- The explorer's social card (og:image), rendered to images/og-image.png by build.sh in this
+     folder. The look of kerrigan-name.space's card, with the explorer's content. Inter is the
+     explorer's own font (css/fonts/): build.sh points the renderer at those files, so the card
+     needs no font installed. Text widths were measured in Inter (the EXPLORER pill sits right
+     after the title, whose width is 562 px at 56 px, centred on its capitals). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <!-- Badge tile, matching the site's header mark: a dark tile ringed in Kerrigan's purple.
+         favicon.svg keeps its white tile, which a browser tab strip needs. -->
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d0d38" />
+      <stop offset="100%" stop-color="#0b0416" />
+    </linearGradient>
+
+    <radialGradient id="purpleGlow" cx="50%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#8341ed" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#8341ed" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="greenGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#43de78" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#43de78" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8341ed" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#140828" stop-opacity="0.55" />
+    </linearGradient>
+  </defs>
+
+  <!-- Page background: the site's own black, as kerrigan.network's, lit by the logo's purple
+       from the top left and its green from the bottom right. -->
+  <rect width="1200" height="630" fill="#000000" />
+  <circle cx="220" cy="50" r="560" fill="url(#purpleGlow)" />
+  <circle cx="1020" cy="600" r="420" fill="url(#greenGlow)" />
+
+  <!-- Subtle grid, in the light purple of the site's dot lattice -->
+  <g opacity="0.07" stroke="#bd81fb" stroke-width="1">
+    <line x1="0" y1="100" x2="1200" y2="100" />
+    <line x1="0" y1="200" x2="1200" y2="200" />
+    <line x1="0" y1="300" x2="1200" y2="300" />
+    <line x1="0" y1="400" x2="1200" y2="400" />
+    <line x1="0" y1="500" x2="1200" y2="500" />
+    <line x1="200" y1="0" x2="200" y2="630" />
+    <line x1="400" y1="0" x2="400" y2="630" />
+    <line x1="600" y1="0" x2="600" y2="630" />
+    <line x1="800" y1="0" x2="800" y2="630" />
+    <line x1="1000" y1="0" x2="1000" y2="630" />
+  </g>
+
+  <rect x="80" y="60" width="1040" height="510" rx="32" fill="url(#cardGrad)" stroke="#8341ed" stroke-opacity="0.45" stroke-width="1.5" />
+
+  <!-- The mark: favicon.svg's geometry (the icon centred on the tile) on the header's dark tile,
+       scaled from its 500x500 canvas to 120 px. -->
+  <g transform="translate(140, 135) scale(0.24)">
+    <rect width="500" height="500" rx="110" ry="110" fill="url(#grad)" stroke="#8341ed" stroke-opacity="0.6" stroke-width="6" />
+    <g transform="translate(66.17 63.41) scale(5.7054)">
+      <path fill="#8341ed" d="M59.17,36.38h-12.04l13.39-13.39c.37-.37.57-.86.58-1.38l.04-8.54c0-.52-.21-1.03-.58-1.4l-3.51-3.51c-.77-.77-2.02-.77-2.78,0l-22.06,22.06L10.13,8.16c-.77-.77-2.02-.77-2.78,0l-3.47,3.47c-.37.37-.58.87-.58,1.39v8.59c0,.53.2,1.02.58,1.39l13.38,13.38H5.27c-1.09,0-1.97.88-1.97,1.97v4.9c0,.53.2,1.02.58,1.39l6.07,6.07c.37.37.87.58,1.39.58h8.09v1.1c0,.53.2,1.02.58,1.39l3.47,3.47c.77.77,2.02.77,2.78,0l5.93-5.93,5.93,5.93c.77.77,2.02.77,2.78,0l3.51-3.51c.37-.37.58-.88.58-1.4v-1.04s8.09,0,8.09,0c.53,0,1.02-.2,1.39-.58l6.07-6.07c.37-.37.58-.87.58-1.39v-4.9c0-1.09-.88-1.97-1.97-1.97Z" />
+      <path fill="#43de78" d="M24.13,15.45l7.98,8.02,8.01-8.01c.94-.94.28-2.56-1.06-2.56h-13.87c-1.33,0-2,1.61-1.06,2.55Z" />
+    </g>
+    <g transform="translate(310.4, 314.4) scale(0.84)">
+      <circle cx="90" cy="90" r="100" fill="#43de78" stroke="#ffffff" stroke-width="16" />
+      <circle cx="50" cy="90" r="20" fill="#1a0a2e" />
+      <circle cx="130" cy="60" r="20" fill="#1a0a2e" />
+      <circle cx="110" cy="130" r="20" fill="#1a0a2e" />
+      <line x1="50" y1="90" x2="130" y2="60" stroke="#1a0a2e" stroke-width="12" />
+      <line x1="50" y1="90" x2="110" y2="130" stroke="#1a0a2e" stroke-width="12" />
+      <line x1="130" y1="60" x2="110" y2="130" stroke="#1a0a2e" stroke-width="12" />
+    </g>
+  </g>
+
+  <text x="290" y="200" font-family="Inter" font-weight="700" font-size="56" fill="#ffffff" letter-spacing="-1">Kerrigan NameSpace</text>
+  <!-- The header's EXPLORER tag. -->
+  <rect x="874" y="157.5" width="166" height="44" rx="22" fill="#8341ed" fill-opacity="0.2" stroke="#bd81fb" stroke-opacity="0.5" stroke-width="1.5" />
+  <text x="957" y="187" font-family="Inter" font-weight="700" font-size="20" letter-spacing="3" fill="#dccafc" text-anchor="middle">EXPLORER</text>
+  <text x="292" y="252" font-family="Inter" font-weight="600" font-size="28" fill="#cba8fb">The explorer of the Kerrigan NameSpace registry</text>
+
+  <text x="140" y="345" font-family="Inter" font-weight="400" font-size="24" fill="#d1d5db">Every name, owner key, destination address and change, block by block.</text>
+  <text x="140" y="385" font-family="Inter" font-weight="400" font-size="24" fill="#9ca3af">Each name's proof is checked against the chain, in your browser.</text>
+
+  <!-- The operations, in the colours of the explorer's badges. -->
+  <g transform="translate(140, 422)">
+    <rect x="0" y="0" width="75" height="40" rx="20" fill="#10b981" fill-opacity="0.15" stroke="#34d399" stroke-opacity="0.3" stroke-width="1.5" />
+    <text x="37.5" y="27" font-family="Inter" font-weight="700" font-size="18" letter-spacing="1.5" fill="#6ee7b7" text-anchor="middle">REG</text>
+    <rect x="85" y="0" width="77" height="40" rx="20" fill="#0ea5e9" fill-opacity="0.15" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1.5" />
+    <text x="123.5" y="27" font-family="Inter" font-weight="700" font-size="18" letter-spacing="1.5" fill="#7dd3fc" text-anchor="middle">UPD</text>
+    <rect x="172" y="0" width="79" height="40" rx="20" fill="#f59e0b" fill-opacity="0.15" stroke="#fbbf24" stroke-opacity="0.3" stroke-width="1.5" />
+    <text x="211.5" y="27" font-family="Inter" font-weight="700" font-size="18" letter-spacing="1.5" fill="#fcd34d" text-anchor="middle">CHG</text>
+    <rect x="261" y="0" width="73" height="40" rx="20" fill="#d946ef" fill-opacity="0.15" stroke="#e879f9" stroke-opacity="0.3" stroke-width="1.5" />
+    <text x="297.5" y="27" font-family="Inter" font-weight="700" font-size="18" letter-spacing="1.5" fill="#f0abfc" text-anchor="middle">LST</text>
+    <rect x="344" y="0" width="73" height="40" rx="20" fill="#94a3b8" fill-opacity="0.15" stroke="#cbd5e1" stroke-opacity="0.3" stroke-width="1.5" />
+    <text x="380.5" y="27" font-family="Inter" font-weight="700" font-size="18" letter-spacing="1.5" fill="#cbd5e1" text-anchor="middle">ULT</text>
+    <rect x="427" y="0" width="77" height="40" rx="20" fill="#f43f5e" fill-opacity="0.15" stroke="#fb7185" stroke-opacity="0.3" stroke-width="1.5" />
+    <text x="465.5" y="27" font-family="Inter" font-weight="700" font-size="18" letter-spacing="1.5" fill="#fda4af" text-anchor="middle">BUY</text>
+  </g>
+
+  <!-- The name page's "Verified on-chain". -->
+  <g transform="translate(140, 478)">
+    <rect x="0" y="0" width="252" height="46" rx="23" fill="#10b981" fill-opacity="0.15" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.5" />
+    <g transform="translate(18, 11) scale(1)" fill="none" stroke="#6ee7b7" stroke-width="2">
+      <path stroke-linejoin="round" d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z" />
+      <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12l2.5 2.5 4.5-5" />
+    </g>
+    <text x="52" y="30" font-family="Inter" font-weight="600" font-size="20" fill="#d1fae5">Verified on-chain</text>
+  </g>
+
+  <text x="1040" y="510" font-family="Inter" font-weight="700" font-size="26" fill="#ffffff" text-anchor="end" opacity="0.9">explorer.kerrigan-name.space</text>
+</svg>
